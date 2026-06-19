@@ -1,0 +1,109 @@
+---- Designing ----
+
+Tech Stack --> core java, spring boot, rest api, JPA/hibernate, MYSQL/oracle
+
+oops --> 1. abstraction 
+	 2. encapsulation
+	 3. inheritance
+	 4. polymorphism
+
+Design phase --> LLD, HLD, system design
+
+design to follow when creating --> design principles --> universal standards
+
+{ 
+
+- Guide to write maintainable scalable code
+- Improve readability 
+
+}
+
+S - Single Responsibility Principle (SLP)
+O - Open Closed Principle 
+L - Liskov substitution Principle
+I - Interface segregation Principle
+D - Dependency Inversion Principle
+
+SLP --> one class is responsible for one function
+
+OCP --> Closed for modification, open for extension aka interface in java
+
+LSP --> Polymorphism, safe inheritance aka subclass replaces parent
+
+ISP --> write multiple interfaces rather than clumping all into one
+
+DIP --> Depend on interface, inject service via constructor, No hard coded dependency, easy to swap implementation, basically 2 or more class implements one interface
+
+---- Design Patterns ----
+
+1. Structural
+2. Creational
+3. Behavioural
+
+PS --> Maintain a singleton object in the JVM
+
+What is Problem --> multiple objs are created
+
+What is solution --> Restrict creation of object (maintain 1)
+
+Now, I have problem and solution, how to use design patterns?
+
+Creational --> instantiation --- Singleton DP
+Structural --> object composition --- Adapter DP
+Behavioural --> object interaction --- Observer DP
+
+Architectural Patterns --> MVC
+
+M - Model
+V - View
+C - Controller
+
+Inheritance --> IS A relationship
+
+Composition --> HAS A relationship
+
+pub cls animal
+pub cls dog extends animal
+
+-->dog is a animal
+
+pub cls university
+cls department
+
+-->university has a department
+
+---- Data Structures And Algorithms ----
+
+DS --> Linear and Non Linear
+
+Array, Linked List - linear
+
+Tree, Graph - Non Linear
+
+Algorithmic Thinking
+
+for adding 2 numbers, thinking should be
+
+--add two numbers (a,b)
+--have to give c
+--class
+--method
+--a+b 
+
+HashMap --> storing in key value pair aka dictionary in python
+for thread safety, concurrent hashmap
+
+Time and Space complexity are important in choosing correct DS
+
+Collection --> is a group of classes and interfaces
+
+Map, List, Set - interfaces
+HashMap, hashset, arraylist, linkedlist, treeset, concurrenthashmap - implementation classes
+
+---- DBMS ----
+
+Backend --> REST API - Insert, update, delete, select, Inner Join, Outer Join, Where, Cursor
+
+Logger / Logging framework --> useful to log information like bugs, errors
+
+********************************
